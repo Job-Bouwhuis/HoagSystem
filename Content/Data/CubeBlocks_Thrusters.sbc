@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
     <CubeBlocks>
-        <!-- Ion thrusters-->
+        <!-- Region Thrust-->
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -59,7 +59,7 @@
             <EdgeType>Light</EdgeType>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>14400</ForceMagnitude>
+            <ForceMagnitude>23040</ForceMagnitude>   <!--Changed from 14400 to 23040-->
             <MaxPowerConsumption>0.200</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -160,7 +160,7 @@
             <EdgeType>Light</EdgeType>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>172800</ForceMagnitude>
+            <ForceMagnitude>276480</ForceMagnitude> <!--Changed from 172800 to 276480-->
             <MaxPowerConsumption>2.4</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -263,7 +263,7 @@
             <BuildTimeSeconds>40</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>345600</ForceMagnitude>
+            <ForceMagnitude>165888</ForceMagnitude> <!--Changed from 103680 to 165888-->
             <MaxPowerConsumption>3.36</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -366,7 +366,7 @@
             <BuildTimeSeconds>90</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>4320000</ForceMagnitude>
+            <ForceMagnitude>6912000</ForceMagnitude> <!--Changed from 4320000 to 6912000 -->
             <MaxPowerConsumption>33.6</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -474,12 +474,12 @@
                     <TypeId>GasProperties</TypeId>
                     <SubtypeId>Hydrogen</SubtypeId>
                 </FuelId>
-                <Efficiency>1</Efficiency>
+                <Efficiency>1.5</Efficiency>
             </FuelConverter>
             <MaxPowerConsumption>7.5</MaxPowerConsumption>
             <MinPowerConsumption>0.000000001</MinPowerConsumption>
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>7200000</ForceMagnitude>
+            <ForceMagnitude>11520000</ForceMagnitude> <!--changed from 7200000 to 11520000-->
             <SlowdownFactor>1</SlowdownFactor>
             <FlameDamageLengthScale>0.6</FlameDamageLengthScale>
             <FlameLengthScale>1.15</FlameLengthScale>
@@ -573,14 +573,14 @@
             <EdgeType>Light</EdgeType>
             <BuildTimeSeconds>40</BuildTimeSeconds>
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>1080000</ForceMagnitude>
+            <ForceMagnitude>1728000</ForceMagnitude> <!--Changed from 1080000 to 1728000-->
             <SlowdownFactor>1</SlowdownFactor>
             <FuelConverter>
                 <FuelId>
                     <TypeId>GasProperties</TypeId>
                     <SubtypeId>Hydrogen</SubtypeId>
                 </FuelId>
-                <Efficiency>1</Efficiency>
+                <Efficiency>1.5</Efficiency>
             </FuelConverter>
             <MaxPowerConsumption>1.25</MaxPowerConsumption>
             <MinPowerConsumption>0.000000001</MinPowerConsumption>
@@ -682,12 +682,12 @@
                     <TypeId>GasProperties</TypeId>
                     <SubtypeId>Hydrogen</SubtypeId>
                 </FuelId>
-                <Efficiency>1</Efficiency>
+                <Efficiency>1.5</Efficiency>
             </FuelConverter>
             <MaxPowerConsumption>0.6</MaxPowerConsumption>
             <MinPowerConsumption>0.000000001</MinPowerConsumption>
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>480000</ForceMagnitude>
+            <ForceMagnitude>768000</ForceMagnitude> <!--Changed from 480000 to 768000-->
             <SlowdownFactor>1</SlowdownFactor>
             <FlameDamageLengthScale>0.6</FlameDamageLengthScale>
             <FlameLengthScale>1.15</FlameLengthScale>
@@ -780,13 +780,13 @@
             <EdgeType>Light</EdgeType>
             <BuildTimeSeconds>10</BuildTimeSeconds>
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>98400</ForceMagnitude>
+            <ForceMagnitude>157440</ForceMagnitude> <!--Changed from 98400 to 157440-->
             <FuelConverter>
                 <FuelId>
                     <TypeId>GasProperties</TypeId>
                     <SubtypeId>Hydrogen</SubtypeId>
                 </FuelId>
-                <Efficiency>1</Efficiency>
+                <Efficiency>1.5</Efficiency>
             </FuelConverter>
             <MaxPowerConsumption>0.125</MaxPowerConsumption>
             <MinPowerConsumption>0.000000001</MinPowerConsumption>
@@ -827,8 +827,10 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
-		
-        <!--Regular atmospheric thrust-->
+        <!--HydrogenThrusters End-->
+
+        <!--Atmospheric thrusters start-->
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -885,7 +887,7 @@
             <BuildTimeSeconds>90</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>6480000</ForceMagnitude>
+            <ForceMagnitude>10368000</ForceMagnitude> <!--Changed from 6480000 to 10368000-->
             <MaxPowerConsumption>16.8</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -996,7 +998,7 @@
             <BuildTimeSeconds>40</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>648000</ForceMagnitude>
+            <ForceMagnitude>1036800</ForceMagnitude>  <!--Changed from 648000 to 1036800-->
             <MaxPowerConsumption>2.4</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1106,7 +1108,7 @@
             <BuildTimeSeconds>20</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>576000</ForceMagnitude>
+            <ForceMagnitude>921600</ForceMagnitude>  <!--Changed from 576000 to 921600-->
             <MaxPowerConsumption>2.4</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1217,7 +1219,7 @@
             <EdgeType>Light</EdgeType>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>96000</ForceMagnitude>
+            <ForceMagnitude>153600</ForceMagnitude> <!--Changed from 96000 to 153600-->
             <MaxPowerConsumption>0.600</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1273,7 +1275,6 @@
             </TargetingGroups>
         </Definition>
         
-		<!--Flat atmospheric thrust-->
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -1335,7 +1336,7 @@
             <BuildTimeSeconds>50</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>2600000</ForceMagnitude>
+            <ForceMagnitude>4160000</ForceMagnitude> <!--Raised from 2600000 to 4160000-->
             <MaxPowerConsumption>6.7</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1388,6 +1389,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -1449,7 +1451,7 @@
             <BuildTimeSeconds>50</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>2600000</ForceMagnitude>
+            <ForceMagnitude>4160000</ForceMagnitude>  <!--Raised from 2600000 to 4160000-->
             <MaxPowerConsumption>6.7</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1502,6 +1504,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -1564,7 +1567,7 @@
             <BuildTimeSeconds>25</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>200000</ForceMagnitude>
+            <ForceMagnitude>320000</ForceMagnitude>  <!--Raised from 200000 to 320000-->
             <MaxPowerConsumption>0.8</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1617,6 +1620,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -1679,7 +1683,7 @@
             <BuildTimeSeconds>25</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>200000</ForceMagnitude>
+            <ForceMagnitude>320000</ForceMagnitude>  <!--Raised from 200000 to 320000-->
             <MaxPowerConsumption>0.8</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1732,6 +1736,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -1793,7 +1798,7 @@
             <BuildTimeSeconds>15</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>230000</ForceMagnitude>
+            <ForceMagnitude>368000</ForceMagnitude>  <!--Raised from 230000 to 368000-->
             <MaxPowerConsumption>1</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1847,6 +1852,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -1908,7 +1914,7 @@
             <BuildTimeSeconds>15</BuildTimeSeconds>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>230000</ForceMagnitude>
+            <ForceMagnitude>368000</ForceMagnitude>  <!--Raised from 230000 to 368000-->
             <MaxPowerConsumption>1</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -1962,6 +1968,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -2023,7 +2030,7 @@
             <EdgeType>Light</EdgeType>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>32000</ForceMagnitude>
+            <ForceMagnitude>51200</ForceMagnitude>  <!--Raised from 32000 to 51200-->
             <MaxPowerConsumption>0.200</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -2078,6 +2085,7 @@
                 <string>Propulsion</string>
             </TargetingGroups>
         </Definition>
+
         <Definition xsi:type="MyObjectBuilder_ThrustDefinition">
             <Id>
                 <TypeId>Thrust</TypeId>
@@ -2139,7 +2147,7 @@
             <EdgeType>Light</EdgeType>
 
             <ResourceSinkGroup>Thrust</ResourceSinkGroup>
-            <ForceMagnitude>32000</ForceMagnitude>
+            <ForceMagnitude>51200</ForceMagnitude>  <!--Raised from 32000 to 51200-->
             <MaxPowerConsumption>0.200</MaxPowerConsumption>
             <MinPowerConsumption>0.000002</MinPowerConsumption>
             <SlowdownFactor>1</SlowdownFactor>
@@ -2195,5 +2203,6 @@
             </TargetingGroups>
         </Definition>
         
+        <!-- End Region Thrust-->
     </CubeBlocks>
 </Definitions>
